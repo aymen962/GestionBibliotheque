@@ -139,3 +139,4 @@ Le script SQL insère automatiquement :
 - Documentation CustomTkinter : https://customtkinter.tomschimansky.com/documentation/
 - mysql-connector-python : https://dev.mysql.com/doc/connector-python/en/
 - MySQL 8.0 Reference : https://dev.mysql.com/doc/refman/8.0/en/
+"# GestionBibliotheque" 
